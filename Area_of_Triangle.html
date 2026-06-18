@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Area of Triangle</h1>
+
+    <label for="">Base : </label>
+    <input id="base" type="number">
+    <br><br>
+    <label for="">Height : </label>
+    <input id="height" type="number">
+    <br><br>
+
+    <button onclick="TriangleArea()">Calculate Area</button>
+    <hr>
+
+    <h1>Output :- </h1>
+    <h1 id="output">****</h1>
+
+    <script>
+        function TriangleArea() {
+            let b = Number(document.getElementById("base").value);
+            let h = Number(document.getElementById("height").value);
+
+            let area = (b * h) / 2;
+            console.log(area);
+
+            document.getElementById("output").innerHTML = 'Area of triangle' + b + ' and height ' + h + ' = ' + area;
+        };
+    </script>
+</body>
+
+</html>

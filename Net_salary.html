@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Net Salary </h1>
+
+    <label for="">Basic Salary : </label>
+    <input id="basic" type="number">
+    <br><br>
+    <label for="">HRA : </label>
+    <input id="hra" type="number">
+    <br><br>
+    <label for="">DA : </label>
+    <input id="da" type="number">
+    <br><br>
+    <label for="">Tax : </label>
+    <input id="tax" type="number">
+    <br><br>
+
+    <button onclick="getNetSalary()"> Net Salary</button>
+    <hr>
+
+    <h1>Output :- </h1>
+    <h1 id="output">****</h1>
+
+    <script>
+        function getNetSalary() {
+            let basic = Number(document.getElementById("basic").value);
+            let hra = Number(document.getElementById("hra").value);
+            let da = Number(document.getElementById("da").value);
+            let tax = Number(document.getElementById("tax").value);
+
+            let netSalary = basic + hra + da - tax;
+            console.log(netSalary);
+
+            document.getElementById("output").innerHTML = 'Net Salary = ' + basic + ' + ' + hra + ' + ' + da + ' - ' + tax + ' = ₹' + netSalary;
+        };
+    </script>
+</body>
+
+</html>

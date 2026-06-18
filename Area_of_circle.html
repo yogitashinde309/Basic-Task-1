@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Area of Circle</h1>
+
+    <label for="">Radius : </label>
+    <input id="radius" type="number">
+    <br><br>
+
+    <button onclick="getArea()">Calculate Area</button>
+    <hr>
+
+    <h1>Output :- </h1>
+    <h1 id="output">****</h1>
+
+    <script>
+        function getArea() {
+            let r = Number(document.getElementById("radius").value);
+            let pi = 3.14;
+
+            let area = pi * r * r;
+            console.log(area);
+
+            document.getElementById("output").innerHTML = 'Area of circle ' + r + ' = ' + area;
+        };
+    </script>
+</body>
+
+</html>

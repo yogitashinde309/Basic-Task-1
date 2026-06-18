@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Area of Square</h1>
+
+    <label for="">Side : </label>
+    <input id="side" type="number">
+    <br><br>
+
+    <button onclick="SquareArea()">Calculate Area</button>
+    <hr>
+
+    <h1>Output :- </h1>
+    <h1 id="output">****</h1>
+
+    <script>
+        function SquareArea() {
+            let s = Number(document.getElementById("side").value);
+
+            let area = s * s;
+            console.log(area);
+
+            document.getElementById("output").innerHTML = 'Area of square ' + s + ' = ' + area;
+        };
+    </script>
+
+</body>
+
+</html>

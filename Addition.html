@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Addition of 2 Number</h1>
+
+    <label for="">Num1 : </label>
+    <input id="num1" type="number">
+    <br><br>
+    <label for="">Num2 : </label>
+    <input id="num2" type="number">
+    <br><br>
+
+
+    <button onclick="getValue2()">Get Value - 2</button>
+    <hr>
+
+    <h1>Output :- </h1>
+    <h1 id="output">****</h1>
+    <script>
+
+        function getValue2() {
+
+            let num1 = parseInt(document.getElementById("num1").value);
+            let num2 = Number(document.getElementById("num2").value);
+
+            let sum = num1 + num2;
+            console.log(sum);
+            document.getElementById("output").innerHTML = 'Sum of ' + num1 + " and " + num2 + " is :" + sum;
+
+        };
+    </script>
+</body>
+
+</html>
